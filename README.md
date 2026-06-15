@@ -2,7 +2,8 @@
 
 
 I am a Master's student in Mathematics and Computer Science at the Tampere University. My primary interests are in studying and under-standing modern algorithms and technologies from a mathematical perspective. I am seeking a position where I can further develop my expertise and expand my knowledge in the field.
-     Alongside my studies, I am a semi-professional orienteer who regularly competes in World Cup events and national-level competitions. Through both academics and sports, I have developed strong analytical, problem-solving, and goal-oriented skills and enduring mindset.
+
+Alongside my studies, I am a semi-professional orienteer who regularly competes in World Cup events and national-level competitions. Through both academics and sports, I have developed strong analytical, problem-solving, and goal-oriented skills and enduring mindset.
 
 <!--
 **mikkoeerola-compmath/mikkoeerola-compmath** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
